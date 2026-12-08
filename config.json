@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "node",
+  "upstream": {
+    "repository": "codepunkt/npm-lockfile-changes",
+    "synced_tag": "v1.0.0",
+    "synced_commit": "b40543471c36394409466fdb277a73a0856d7891",
+    "archived": false
+  }
+}
